@@ -207,11 +207,11 @@ nav li a:hover{
   .hero-section{
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 50px;
   }
 
   .hero-section img{
-    height: 150px;
+    height: 130px;
   }
 
   .hero-section .text{
