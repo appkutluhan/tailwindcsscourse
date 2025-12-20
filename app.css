@@ -196,6 +196,10 @@ nav li a:hover{
 
 
 @media (max-width: 501px) {
+    header{
+        padding: 15px 20px;
+    }
+
   nav ul{
     display: none;
   }
@@ -212,6 +216,9 @@ nav li a:hover{
 
   .hero-section .text{
     width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   .about-section{
@@ -226,6 +233,9 @@ nav li a:hover{
 
   .about-section .text{
     width: 100%;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
   .resume-section{
