@@ -1,194 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-  <!-- Fontawesome CDN -->
-   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Font Awesome CDN-->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 
-  <!-- Tailwind CDN -->
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-
-  <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-  <title>Personal Portfolio</title>
-
-  <style>
-    body {
-      font-family: 'Poppins', sans-serif;
-    }
-  </style>
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="app.css">
+    <title>Kutluhan KURT</title>
 </head>
+<body bgcolor="#FCF8F8">
+    <!-- Header -->
+    <header>
+        <nav>
+            <!-- Logo -->
+            <h1 class="logo"><i class="fa-solid fa-code"></i> Kutluhan</h1>
 
-<body class="bg-white text-gray-800">
+            <!-- Menu -->
+            <div class="menu-links">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#resume">Resume</a></li>
+                    <li><a href="#project">Projects</a></li>
+                </ul>
 
-  <!-- Header / Navbar -->
-  <header class="sticky top-0 z-50 bg-black text-white shadow-md">
-    <nav class="max-w-7xl mx-auto flex items-center justify-between h-14 px-4">
+                <!-- Contact Button -->
+                <a href="#contact" class="contanct btn">Contact</a>
+            </div>
+        </nav>
+    </header>
 
-      <!-- Logo -->
-      <h1 class="text-lg font-semibold">
-        Bukke
-      </h1>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <!-- Text -->
+         <div class="text">
 
-      <!-- Menu -->
-      <ul class="hidden md:flex items-center gap-8 text-sm">
-        <li class="hover:text-purple-400 cursor-pointer"><a href="#home">Home</a></li>
-        <li class="hover:text-purple-400 cursor-pointer"><a href="#about">About</a></li>
-        <li class="hover:text-purple-400 cursor-pointer"><a href="#project">Projects</a></li>
-      </ul>
+            <div class="header">
+                <div class="circle"></div>
+                <h2>Hi I am Kutluhan Kurt <i class="fa-regular fa-file-code"></i></h2>
+            </div>
 
-      <!-- Button -->
-      <a
-        href="#"
-        class="hidden md:inline-flex items-center justify-center bg-purple-600 hover:bg-purple-700 text-white text-sm px-4 py-2 rounded transition"
-      >
-        Contact
-      </a>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem officiis recusandae ex in dignissimos tempore suscipit doloremque, voluptate nemo, magni rem ab labore, sed nostrum?</p>
 
-      <!-- Mobile Menu Button -->
-      <button class="md:hidden text-white">
-        ☰
-      </button>
+            <div class="links">
+                <a href="#" class="btn">GitHub</a>
+                <a href="#" class="btn-two">Contact</a>
+            </div>
+         </div>
 
-    </nav>
-  </header>
+         <img src="./assets/undraw_under-construction_hdrn.svg" alt="">
+    </section>
 
-  <!-- Hero Section -->
-  <section id="home" class="min-h-dvh flex items-center justify-center px-4">
-    <div class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-10">
+    <!-- About Section -->
 
-      <!-- Text -->
-      <div class="md:w-1/2 text-center md:text-left space-y-4">
-        <h1 class="text-3xl md:text-4xl font-semibold text-purple-600">
-          Hi, I'm Bukke 👋
-        </h1>
+    <section id="about" class="about-section">
 
-        <p class="text-lg md:text-xl text-gray-600">
-          Full Stack Developer
-        </p>
+        <!-- IMG -->
+        <img src="./assets/undraw_distractions_jmxk.svg" alt="">
 
-        <p class="text-sm text-gray-500 max-w-md mx-auto md:mx-0">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit.
-          Reprehenderit recusandae placeat aspernatur ducimus deserunt delectus.
-        </p>
+        <!-- Text -->
+        <div class="text">
 
-        <div class="flex justify-center md:justify-start gap-4 pt-4">
-          <a
-            href="#"
-            class="bg-purple-600 hover:bg-purple-700 text-white text-sm px-5 py-2 rounded transition"
-          >
-            GitHub
-          </a>
+            <div class="header">
+                <div class="circle"></div>
+                <h2>Who Am I ?</h2>
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid, debitis! Facere dolore ipsa labore atque, illum aut ex quo unde reprehenderit quia, veritatis obcaecati ipsum perferendis totam ipsam similique aperiam possimus. Omnis nulla quos voluptas architecto maiores consequatur, explicabo, quod nostrum odit accusamus minima repellendus.</p>
 
-          <a
-            href="#"
-            class="border border-purple-600 text-purple-600 hover:bg-purple-600 hover:text-white text-sm px-5 py-2 rounded transition"
-          >
-            Contact
-          </a>
         </div>
-      </div>
+    </section>
 
-      <!-- Image -->
-      <div class="md:w-1/2 flex justify-center">
-        <img
-          src="https://picsum.photos/250/320"
-          alt="Profile"
-          class="rounded-xl shadow-xl"
-        />
-      </div>
-
-    </div>
-  </section>
-
-<!-- About Section -->
-
-  <section id="about" class="min-h-dvh flex items-center justify-center px-4">
-    <div class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row items-center gap-3">
-       <!-- Image -->
-     <div class="md:w-1/2 flex justify-center">
-      <img src="https://picsum.photos/250/320" alt="" class="rounded-xl shadow-xl">
-     </div>
-
-     <!-- About text -->
-
-     <div class="md:w-1/2 flex flex-col justify-center  gap-10">
-      <h1 class="text-purple-700 text-3xl font-semibold ">● Who am I ?</h1>
-     <p class="text-gray-800 text-sm mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit quos fugiat optio qui nulla eligendi est exercitationem sequi quisquam, nostrum delectus id veritatis nisi eius, hic ullam. Nobis est dolorem at similique fuga quod natus aliquid, nihil eos expedita cum quaerat, exercitationem reprehenderit consequatur commodi!</p>
-     
-     <!-- Social Media Links -->
-      <div class="flex">
-        <ul class="flex gap-5 text-xl text-purple-700">
-          <li><i class="fa-brands fa-instagram hover:text-purple-400"></i></li>
-          <li><i class="fa-brands fa-instagram hover:text-purple-400"></i></li>
-          <li><i class="fa-brands fa-instagram hover:text-purple-400"></i></li>
-          <li><i class="fa-brands fa-instagram hover:text-purple-400"></i></li>
-          <li><i class="fa-brands fa-instagram hover:text-purple-400"></i></li>
-        </ul>
-      </div>
-     </div>
-    </div>
-    
-  </section>
-
-  <!-- Project Section -->
-
-  <section class="min-h-dvh flex justify-center gap-10 ">
-    <div class="md:w-1/2 flex flex-col justify-center  gap-10">
-
-      <!-- Cards -->
-       <div class="flex gap-10">
-        <div class=" rounded-xl h-auto w- bg-gray-100 shadow-xl p-2 flex flex-col gap-3">
-          <img src="https://picsum.photos/300/200" alt="" class="rounded-xl">
-          <h1 class="text-purple-700 font-semibold text-xl">Tailwind CSS Personal Portfolio Project</h1>
-          <hr class="text-purple-700">
-          <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, ducimus!</p>
+    <!-- Resume Section -->
+     <section id="resume" class="resume-section">
+        <div class="skills box">
+            <h2><div class="circle"></div>Skills</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Node.js</li>
+                <li>React</li>
+                <li>PostgreSQL</li>
+                <li>React Native</li>
+            </ul>
         </div>
-
-        <div class=" rounded-xl h-auto w-auto bg-gray-100 shadow-xl p-2 flex flex-col gap-3">
-          <img src="https://picsum.photos/300/200" alt="" class="rounded-xl">
-          <h1 class="text-purple-700 font-semibold text-xl">Tailwind CSS Personal Portfolio Project</h1>
-          <hr class="text-purple-700">
-          <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, ducimus!</p>
+        <div class="expreience box">
+            <h2><div class="circle"></div>Expreience</h2>
+            <ul>
+                <li>Espiye Kaymakamlığı Stajyer (3 ay)</li>
+            </ul>
         </div>
-
-        <div class=" rounded-xl h-auto w-auto bg-gray-100 shadow-xl p-2 flex flex-col gap-3">
-          <img src="https://picsum.photos/300/200" alt="" class="rounded-xl">
-          <h1 class="text-purple-700 font-semibold text-xl">Tailwind CSS Personal Portfolio Project</h1>
-          <hr class="text-purple-700">
-          <p class="text-gray-500 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis, ducimus!</p>
+        <div class="education box">
+            <h2><div class="circle"></div>Education</h2>
+            <ul>
+                <li>Giresun Sağlık Meslek Lisesi</li>
+                <li>Giresun MYO - Bilgisayar Programcılığı (Önlisasn)</li>
+            </ul>
         </div>
+        <div class="languages box">
+            <h2><div class="circle"></div>Languages</h2>
+            <ul>
+                <li>Turkish</li>
+                <li>English</li>
+            </ul>
+        </div>
+     </section>
+
+     <!-- Projects Section -->
+     <section id="project" class="project-section">
+        
+     </section>
 
 
-       </div>
+     <!-- Contact Section -->
+      <section id="contact" class="contact-seciton">
 
-
-    </div>
-  </section>
-
-  <!-- Footer -->
-
-  <footer class="bg-purple-700 flex h-30 items-center px-15 gap-50">
-
-    <!-- Links -->
-     <ul class="text-white text-sm">
-      <li>Home</li>
-      <li>About</li>
-      <li>Projects</li>
-     </ul>
-
-     <!-- Contact -->
-      <ul class="text-white text-sm">
-        <li>Phone : +90 555 555 55 55</li>
-        <li>Mail : kutluhan-kurt@outlook.com</li>
-      </ul>
-  </footer>
-
-
+      </section>
 </body>
 </html>
