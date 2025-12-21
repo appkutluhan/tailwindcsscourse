@@ -194,6 +194,14 @@ nav li a:hover{
     transform: scale(1.1);
 }
 
+.project-card{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
 
 @media (max-width: 501px) {
     header{
